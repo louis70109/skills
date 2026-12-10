@@ -24,7 +24,7 @@ Follow these rules for each new skill. 新增 skill 時必須遵守：
 4. **Start** the skill body with: "Write in STE. See `ste-zh`." 內文開頭加：「Write in STE. See `ste-zh`.」
 5. **Keep** it short. Apply `skills/minimal-dev/SKILL.md` to the skill itself. 保持精簡，skill 本身也套用 minimal-dev。
 6. **Check** if an existing row, `review-code`, or `security-checklist` must link to the new skill. Update them. 檢查是否需讓既有列、`review-code`、`security-checklist` 連結新 skill，並一併更新。
-7. **Commit** the skill and the table change together. 新 skill 與表格變更同一個 commit。
+7. **Update** the README skills table and both `apm install` lines. Run `scripts/check.sh`. **Commit** the skill, the table change, and the README change together. 更新 README 的 Skills 表與兩行 `apm install`；執行 `scripts/check.sh`；新 skill、表格與 README 變更同一個 commit。
 
 ## Upstream skills 上游 skill
 
