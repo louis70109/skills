@@ -8,6 +8,7 @@
 - `skills/`：各個 skill。每個 skill 一個資料夾，內含 `SKILL.md`。路由表在 `skills/skill-router/SKILL.md`。
 - 專案層：每個專案在 `.agents/` 保存自己的記憶與 skills。見下方「專案層」。
 - `upstream.json` 與 `.github/workflows/upstream-sync.yml`：追蹤上游 skill。每週日自動檢查，有更新時開 PR 或 issue（需人工審查後合併）。
+- `scripts/check.sh`：檢查 `AGENTS.md` 區塊、路由表、`skills/`、下方 Skills 表、兩行 `apm install` 與 `upstream.json` 的 commit 是否一致。新增或移除 skill 時，README 的 Skills 表與安裝指令要手動同步，改完執行此腳本（只需 bash）。
 
 ### Skills
 
