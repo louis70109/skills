@@ -19,7 +19,7 @@ This repo is the base layer. Each project adds its own layer in `.agents/` (see 
 Follow these rules for each new skill. 新增 skill 時必須遵守：
 
 1. **Read** the routing table in `skills/skill-router/SKILL.md` first. Do not repeat a rule that another skill has. Link to that skill. 先讀路由表；不重複其他 skill 已有的規則，改為連結。
-2. **Add a row** to that table in the same change. A skill without a row is not valid. Write a clear "When" that an agent can match. Add "Signals" if files or code show the need. 同一次變更中新增一列；未登記的 skill 無效；「情境」必須清楚到 agent 能比對；檔案或程式碼能看出需求時，填寫「訊號」。
+2. **Add a row** to that table in the same change. A skill without a row is not valid. Two skills have no row: `skill-router` (the entry point; the block above loads it) and `skills/asd-ste100` (see Upstream skills). Write a clear "When" that an agent can match. Add "Signals" if files or code show the need. 同一次變更中新增一列；未登記的 skill 無效，唯二例外：入口 `skill-router`（上方區塊載入它）與 `skills/asd-ste100`（見上游 skill）；「情境」必須清楚到 agent 能比對；檔案或程式碼能看出需求時，填寫「訊號」。
 3. **Put** the skill at `skills/<name>/SKILL.md`. The front matter needs `name` and `description`. The `description` says when to use it, in EN and ZH. 放在 `skills/<name>/SKILL.md`；front matter 需有 `name` 與中英文 `description`（說明何時使用）。
 4. **Start** the skill body with: "Write in STE. See `ste-zh`." 內文開頭加：「Write in STE. See `ste-zh`.」
 5. **Keep** it short. Apply `skills/minimal-dev/SKILL.md` to the skill itself. 保持精簡，skill 本身也套用 minimal-dev。
